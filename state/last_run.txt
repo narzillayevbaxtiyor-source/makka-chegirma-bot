@@ -1,7 +1,7 @@
-2026-12-05 00:55
-– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/al-nokhba-markets-offers
-– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/othaim-market-offers
-– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/deals/tea-coffee
-– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/deals/arabic-sweets-products
-✅ Joylandi: Carrefour — 8 ta mahsulot (https://qooty.net/en/ksa/makkah/carrefour-offers)
-Bot ishladi: 1 ta post, 0 ta xato.
+2026-12-05 17:11
+⚠️ https://qooty.net/en/ksa/makkah/carrefour-offers: to'g'ridan: HTTP 403; Jina HTTP 200
+⚠️ https://qooty.net/en/ksa/makkah/deals/breads-buns: to'g'ridan: HTTP 403; Jina HTTP 200
+⚠️ https://qooty.net/en/ksa/makkah/lulu-market-offers: to'g'ridan: HTTP 403; Jina HTTP 200
+⚠️ https://qooty.net/en/ksa/makkah/panda-offers: to'g'ridan: HTTP 403; Jina HTTP 200
+⚠️ https://qooty.net/en/ksa/makkah/al-nokhba-markets-offers: to'g'ridan: HTTP 403; Jina HTTP 200
+Bot ishladi: 0 ta post, 5 ta xato.

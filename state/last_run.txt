@@ -1,7 +1,7 @@
-2026-12-11 10:06
-⚠️ https://qooty.net/en/ksa/makkah/deals/arabic-sweets-products: to'g'ridan: HTTP 403; Jina HTTP 200
-⚠️ https://qooty.net/en/ksa/makkah/al-nokhba-markets-offers: to'g'ridan: HTTP 403; Jina HTTP 200
-⚠️ https://qooty.net/en/ksa/makkah/panda-offers: to'g'ridan: HTTP 403; Jina HTTP 200
+2026-12-12 00:53
 ⚠️ https://qooty.net/en/ksa/makkah/deals/laundry: to'g'ridan: HTTP 403; Jina HTTP 200
 ⚠️ https://qooty.net/en/ksa/makkah/deals/breads-buns: to'g'ridan: HTTP 403; Jina HTTP 200
+⚠️ https://qooty.net/en/ksa/makkah/lulu-market-offers: to'g'ridan: HTTP 403; Jina HTTP 200
+⚠️ https://qooty.net/en/ksa/makkah/carrefour-offers: to'g'ridan: HTTP 403; Jina HTTP 200
+⚠️ https://qooty.net/en/ksa/makkah/panda-offers: to'g'ridan: HTTP 403; Jina HTTP 200
 Bot ishladi: 0 ta post, 5 ta xato.

@@ -1,7 +1,12 @@
-2026-12-30 15:42
-⚠️ https://qooty.net/en/ksa/makkah/deals/breads-buns: to'g'ridan: HTTP 403; Jina HTTP 401
-⚠️ https://qooty.net/en/ksa/makkah/deals/arabic-sweets-products: to'g'ridan: HTTP 403; Jina HTTP 401
-⚠️ https://qooty.net/en/ksa/makkah/carrefour-offers: to'g'ridan: HTTP 403; Jina HTTP 401
-⚠️ https://qooty.net/en/ksa/makkah/panda-offers: to'g'ridan: HTTP 403; Jina HTTP 401
-⚠️ https://qooty.net/en/ksa/makkah/deals/tea-coffee: to'g'ridan: HTTP 403; Jina HTTP 401
-Bot ishladi: 0 ta post, 5 ta xato.
+2026-12-30 23:39
+  ↪ Jina orqali o'qildi (HTTP 403): https://qooty.net/en/ksa/makkah/al-nokhba-markets-offers
+– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/al-nokhba-markets-offers
+  ↪ Jina orqali o'qildi (HTTP 403): https://qooty.net/en/ksa/makkah/panda-offers
+– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/panda-offers
+  ↪ Jina orqali o'qildi (HTTP 403): https://qooty.net/en/ksa/makkah/deals/arabic-sweets-products
+– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/deals/arabic-sweets-products
+  ↪ Jina orqali o'qildi (HTTP 403): https://qooty.net/en/ksa/makkah/deals/breads-buns
+– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/deals/breads-buns
+  ↪ Jina orqali o'qildi (HTTP 403): https://qooty.net/en/ksa/makkah/deals/tea-coffee
+– Yetarli katta chegirma yo'q (0 ta): https://qooty.net/en/ksa/makkah/deals/tea-coffee
+Bot ishladi: 0 ta post, 0 ta xato.
